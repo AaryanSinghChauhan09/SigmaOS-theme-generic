@@ -1,0 +1,31 @@
+/* Generic SigmaOS Waybar theme – neutral grey palette */
+window#waybar {
+    background: rgba(42, 42, 42, 0.8);
+    color: #d0d0d0;
+}
+module.text.text {
+    color: #d0d0d0;
+}
+module.text.background {
+    background: rgba(42, 42, 42, 0.8);
+}
+
+/* Clock format */
+#clock {
+    color: #88c0d0;
+}
+
+/* Battery */
+#battery {
+    color: #b5bd68;
+}
+
+/* Network */
+#network {
+    color: #5bc4af;
+}
+
+/* Audio */
+#audio {
+    color: #c4a74a;
+}

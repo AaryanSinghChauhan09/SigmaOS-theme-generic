@@ -1,0 +1,23 @@
+# AGENTS — SigmaOS-theme-generic
+
+Generic SigmaOS desktop theme.
+
+Automated agents working on this component must:
+- Keep theme files compatible with Hyprland and Waybar.
+- Maintain neutral, professional design aesthetic.
+- Keep all documentation SigmaOS-native.
+- Keep `COMPONENT.toml`, `README.md` (`## See Also`), and `tools-sigmaos.sh` up to date.
+
+## Build & Test
+
+```sh
+# Test theme application
+cp -r usr/share/sigmaos/themes/generic /tmp/test-theme
+sigmaos-theme apply generic
+```
+
+## Rules
+
+- GPL-3.0-or-later license.
+- Theme must be accessible (WCAG AA contrast ratios).
+- Component manifest: `COMPONENT.toml`.
