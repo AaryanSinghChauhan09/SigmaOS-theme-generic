@@ -1,0 +1,14 @@
+# SigmaOS Generic Cursor Theme
+# References Bibata-Modern-Classic
+
+[Cursor Theme]
+Name=SigmaOS Generic
+Comment=Neutral cursor theme for SigmaOS
+Inherits=Bibata-Modern-Classic,breeze,cursors
+
+[Cursor Theme:SigmaOS Generic]
+Directories=24x24
+
+[24x24]
+Size=24
+Type=Fixed

@@ -2,34 +2,43 @@
 
 Generic SigmaOS desktop theme with neutral grey palette.
 
-## Purpose
+## Overview
 
-Provides a baseline theme that works across all SigmaOS installations. This is the fallback theme when distro-specific themes are not available.
-
-## Features
-
-- **Neutral grey palette** — Professional, unobtrusive design
-- **Hyprland configuration** — Window manager theming
-- **Waybar styling** — Status bar appearance
-- **GTK compatibility** — Works with GTK applications
+Provides a complete desktop theming solution for SigmaOS with neutral, professional aesthetics inspired by Arch/Omarchy. Includes configurations for Hyprland, Waybar, GTK, terminals, icons, cursors, and wallpapers.
 
 ## Components
 
-- `hyprland.conf` — Hyprland window manager configuration
-- `waybar.css` — Waybar status bar styling
+- **Hyprland**: Window manager configuration with neutral colors
+- **Waybar**: Status bar styling with subtle transparency
+- **GTK 3.0/4.0**: Application theming for GTK-based apps
+- **Icons**: Papirus-Dark based icon theme
+- **Cursors**: Bibata-Modern-Classic cursor theme
+- **Wallpapers**: Gradient background configuration
+- **Terminals**: Foot and Alacritty color schemes
+
+## Installation
+
+```bash
+./tools-sigmaos.sh install
+```
 
 ## Usage
 
-This theme is automatically selected when no distro-specific theme is chosen during installation.
+Apply the theme using `sigmaos-theme`:
 
 ```bash
-# Apply theme
-cp -r usr/share/sigmaos/themes/generic ~/.config/sigmaos/theme
 sigmaos-theme apply generic
 ```
 
+## Color Palette
+
+- **Background**: `#2A2A2A` (dark grey)
+- **Foreground**: `#D0D0D0` (light grey)
+- **Accent**: `#88C0D0` (muted blue)
+- **Selection**: `#4C566A` (medium grey)
+
 ## See Also
 
-- [SigmaOS-theme-arch](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-arch) — Arch-optimized theme
-- [SigmaOS-theme-debian](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-debian) — Debian-optimized theme
-- [SigmaOS-system-profile](https://github.com/AaryanSinghChauhan09/SigmaOS-system-profile) — Declarative configuration
+- [SigmaOS-theme-arch](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-arch) — Arch-specific theme
+- [SigmaOS-theme-debian](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-debian) — Debian-specific theme
+- [SigmaOS-sigmaos-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-sigmaos-theme) — Theme manager
