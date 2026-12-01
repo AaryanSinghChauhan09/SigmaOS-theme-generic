@@ -4,7 +4,7 @@ Generic SigmaOS desktop theme with neutral grey palette.
 
 ## Overview
 
-Provides a complete desktop theming solution for SigmaOS with neutral, professional aesthetics inspired by Arch/Omarchy. Includes configurations for Hyprland, Waybar, GTK, terminals, icons, cursors, and wallpapers.
+Provides a complete desktop theming solution for SigmaOS with neutral, professional aesthetics inspired by Arch/SigmaOS. Includes configurations for Hyprland, Waybar, GTK, terminals, icons, cursors, and wallpapers.
 
 ## Components
 
