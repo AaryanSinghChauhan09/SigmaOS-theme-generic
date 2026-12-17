@@ -21,3 +21,7 @@ sigmaos-theme apply generic
 - GPL-3.0-or-later license.
 - Theme must be accessible (WCAG AA contrast ratios).
 - Component manifest: `COMPONENT.toml`.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-theme-generic-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
