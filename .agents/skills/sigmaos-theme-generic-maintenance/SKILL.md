@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-generic-maintenance
-description: Maintain SigmaOS-theme-generic (sigmaos): SigmaOS generic desktop theme
+description: "Maintain SigmaOS-theme-generic (sigmaos): SigmaOS generic desktop theme"
 ---
 
 # SigmaOS-theme-generic Maintenance & Parity Skill
