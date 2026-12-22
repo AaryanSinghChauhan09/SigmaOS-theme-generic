@@ -41,4 +41,4 @@ sigmaos-theme apply generic
 
 - [SigmaOS-theme-arch](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-arch) — Arch-specific theme
 - [SigmaOS-theme-debian](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-debian) — Debian-specific theme
-- [SigmaOS-sigmaos-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-theme) — Theme manager
+- [SigmaOS-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-theme) — Theme manager
