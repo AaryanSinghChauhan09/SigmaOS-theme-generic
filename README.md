@@ -37,6 +37,12 @@ sigmaos-theme apply generic
 - **Accent**: `#88C0D0` (muted blue)
 - **Selection**: `#4C566A` (medium grey)
 
+## What's next
+
+- Declared next milestone: Integration with system profile
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-theme-arch](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-arch) — Arch-specific theme
